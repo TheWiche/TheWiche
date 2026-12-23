@@ -1,37 +1,20 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Nelson Cotes - Software Engineer" />
-</div>
+<a href="https://thewiche.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscura.png">
+    <img src="assets/portada-clara.png" alt="Nelson Cotes. Sistemas que no se caen cuando se cae el internet. Apps, motores y dispositivos desde Riohacha.">
+  </picture>
+</a>
 
-<br>
+**[Portafolio](https://thewiche.github.io/)** · [Correo](mailto:cotesyepez@gmail.com) · [X](https://x.com/nelsonwillinton) · [YouTube](https://youtube.com/channel/UC8SWv_-GcB1r9kiSZ16N1dw)
 
-<div align="center">
-  <strong>Software Engineer · Riohacha, Colombia 🇨🇴</strong><br>
-  <em>Diseño y desarrollo de arquitecturas offline-first, soluciones POS escalables y aplicaciones multiplataforma.</em>
-  
-  <br><br>
-  
-  <a href="#" style="text-decoration: none;">LinkedIn</a> · 
-  <a href="#" style="text-decoration: none;">Email</a> · 
-  <a href="#" style="text-decoration: none;">Portafolio</a> · 
-  <a href="#" style="text-decoration: none;">X</a>
-</div>
+| Proyecto | Qué es | Sin internet |
+| :--- | :--- | :--- |
+| **[Control de acceso](https://github.com/TheWiche/control-acceso)** | Cerradura con ESP32, tarjetas y panel web | Abre con las tarjetas que tiene guardadas |
+| **[TheBase](https://github.com/TheWiche/the-base)** | La billetera del mesero, para Android | Funciona el turno completo |
+| **[Kroma QR](https://github.com/TheWiche/Kroma_QR)** | Estudio de códigos QR, de uno en uno o por lotes | Genera todo en el navegador |
+| **[Vora](https://github.com/TheWiche/vora)** | Editor de fotos con IA para Android y Windows | Edita con los modelos ya descargados |
+| **[Vyro](https://github.com/TheWiche/vyro)** | Música y video para Android, Android TV y Windows | Suena todo lo guardado |
 
-<br>
+También: [Estudio Foto](https://github.com/TheWiche/photo-editor-online), [Aves XR](https://github.com/TheWiche/ProyectoAvesXR) y [Motos XR](https://github.com/TheWiche/ProyectoMotosXR).
 
-### Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,sqlite,supabase,html,css,js,vite&theme=dark" alt="Tech Stack" />
-  <p align="center">
-    <sub style="color: #8b949e;"><b>Bases de datos & Backend:</b> SQLite, Supabase, Isar, Drift &nbsp; | &nbsp; <b>Frameworks & Herramientas:</b> Riverpod, GoRouter, Uvicorn, WebXR</sub>
-  </p>
-</div>
-
-### Projects
-
-| Proyecto | ¿Qué es? | Stack | Enlace |
-| :--- | :--- | :--- | :--- |
-| **[TheBase 2.0](https://github.com/TheWiche/TheBase-2.0)** | Billetera y KDS para meseros (Mobile). Arquitectura offline-first con persistencia local ultrarrápida y gestión de estado reactiva. | Flutter, Dart, Isar, Riverpod | [Ver Código](https://github.com/TheWiche/TheBase-2.0) |
-| **[Drunks-POS](https://github.com/TheWiche/Drunks-POS)** | Sistema POS completo para coctelería (Cliente-Servidor). Concurrencia con WebSockets, sincronización en la nube y persistencia local. | FastAPI, Python, SQLite, Supabase | [Ver Código](https://github.com/TheWiche/Drunks-POS) |
-| **[En Limpio](https://github.com/TheWiche/en-limpio)** | App para cuadre de caja y registro de ventas. Persistencia relacional local, comprobantes fotográficos y gráficos estadísticos. | Flutter, Drift, fl_chart | [Ver Código](https://github.com/TheWiche/en-limpio) |
-| **[MotosXR](https://github.com/TheWiche/ProyectoMotosXR)** | Catálogo interactivo de motocicletas. Integración de modelos 3D interactivos y realidad aumentada (WebAR) sin dependencias pesadas. | Vite, JS, HTML/CSS, WebXR | [Ver Código](https://github.com/TheWiche/ProyectoMotosXR) |
+Trabajo con Flutter, Kotlin, Rust, C++ y ESP32, TypeScript, React, Supabase y Python.
